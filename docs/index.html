@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPC DISK · Amstrad CPC disk editor for PC</title>
+<meta name="description" content="Open and edit Amstrad CPC .dsk images on your PC, create CP/M disks and prepare the USB stick of a Gotek. Free and open source, for Windows and Linux.">
+<meta name="theme-color" content="#000080">
+<link rel="canonical" href="https://cpc-disk.slr-ai.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cpc-disk.slr-ai.com/">
+<meta property="og:site_name" content="CPC DISK">
+<meta property="og:title" content="CPC DISK · Amstrad CPC disk editor for PC">
+<meta property="og:description" content="Open and edit Amstrad CPC .dsk images on your PC, create CP/M disks and prepare the USB stick of a Gotek. Free and open source, for Windows and Linux.">
+<meta property="og:image" content="https://cpc-disk.slr-ai.com/assets/img/og-cpc-disk.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CPC DISK: a 3-inch disk and the program window">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cpc-disk.slr-ai.com/">
+<link rel="alternate" hreflang="fr" href="https://cpc-disk.slr-ai.com/fr/">
+<link rel="alternate" hreflang="es" href="https://cpc-disk.slr-ai.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://cpc-disk.slr-ai.com/">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/PressStart2P-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.className+=" js";</script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="index.html" aria-label="CPC DISK, home page">CPC <span>DISK</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav aria-label="Main" class="nav-wrap">
+<ul class="nav" id="nav"><li><a href="#features">Features</a></li><li><a href="#start">Get started</a></li><li><a href="#download">Download</a></li><li><a href="#keys">Shortcuts</a></li><li><a href="#projects">More projects</a></li><li><a href="https://github.com/ChristopheCruz/CPC-DISK">GitHub</a></li></ul>
+</nav>
+<ul class="langs" aria-label="Language"><li><span aria-current="true" title="English">EN</span></li><li><a href="fr/index.html" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a></li><li><a href="es/index.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></li></ul>
+</div>
+</header>
+<main id="main" tabindex="-1">
+
+<section class="hero" aria-labelledby="top-title">
+<div class="wrap hero-grid">
+<div>
+<p class="tag">FOR WINDOWS AND LINUX</p>
+<h1 id="top-title">CPC DISK</h1>
+<p class="lead">Your Amstrad CPC disks, open on your PC.</p>
+<p>A <code>.dsk</code> image editor that looks like a CPC screen. It shows the files of a disk, adds and extracts them, and prepares the USB stick of a Gotek. Free and open source.</p>
+<div class="actions">
+<a class="btn" href="https://github.com/ChristopheCruz/CPC-DISK/releases/download/v1.3.0/cpc-dsk-gui-1.3.0-windows-x64.exe">Windows<small>nothing to install</small></a>
+<a class="btn ghost" href="https://github.com/ChristopheCruz/CPC-DISK/releases/download/v1.3.0/cpc-dsk-gui-1.3.0-linux-x64">Linux<small>a single file</small></a>
+</div>
+<p class="ready" role="img" aria-label="On the CPC, CAT lists the files of the disk">Ready<br>CAT<br><span class="cursor"></span></p>
+</div>
+<figure class="crt-fig"><div class="crt"><a href="screenshot-monitors-en.png" title="Enlarge"><img src="screenshot-monitors-en.png" width="1620" height="960" alt="The CPC DISK window, half in color, half in green: the files of a disk on the left, the content of one of them on the right" fetchpriority="high" decoding="async"></a></div><figcaption><strong>Color or green monitor</strong>The F3 key switches between the two.</figcaption></figure>
+</div>
+</section>
+
+<section id="features" aria-labelledby="features-h">
+<div class="wrap">
+<h2 id="features-h">What it can do</h2>
+<div class="rangee">
+<figure class="crt-fig"><div class="crt"><a href="screenshot-en.png" title="Enlarge"><img src="screenshot-en.png" width="1620" height="960" alt="The Disk tab: eleven files, and the content of the first one, a BASIC program, in hexadecimal and as text" loading="lazy" decoding="async"></a></div></figure>
+<div>
+<h3>The files of a disk</h3>
+<p>The list is the one the CPC reads: name, type, length and address.</p>
+<ul>
+<li>Add a file from the PC, with or without an AMSDOS header. Extract or delete the ones on the disk.</li>
+<li>Read the content of a file or a sector, in hexadecimal and as text.</li>
+<li>Create a blank disk, or a bootable CP/M 2.2 disk.</li>
+</ul>
+</div>
+</div>
+<div class="rangee inverse">
+<figure class="crt-fig"><div class="crt"><a href="screenshot-gotek-en.png" title="Enlarge"><img src="screenshot-gotek-en.png" width="1620" height="960" alt="The Gotek tab: the list of disks, their names on the USB stick and the buttons that prepare it" loading="lazy" decoding="async"></a></div></figure>
+<div>
+<h3>The USB stick of a Gotek</h3>
+<p>A Gotek replaces the CPC’s disk drive: it reads disk images from a USB stick.</p>
+<ul>
+<li>Put your disks in order. They are copied with numbered names, which you can change.</li>
+<li>For the HxC firmware, the file selector and the <code>.dsk</code> images are copied together.</li>
+<li>You can also make a full image of the stick, to write with Rufus or balenaEtcher.</li>
+</ul>
+</div>
+</div>
+<div class="rangee">
+<figure class="crt-fig"><div class="crt"><a href="screenshot-samples-en.png" title="Enlarge"><img src="screenshot-samples-en.png" width="1620" height="960" alt="The Samples tab: nine drum sounds, their settings, the original wave and the CPC rendering" loading="lazy" decoding="async"></a></div></figure>
+<div>
+<h3>Sounds for SEQ-16</h3>
+<p><a href="https://seq16.slr-ai.com/">SEQ-16</a> is a sequencer for the CPC. It plays recorded sounds, stored in <code>.SMP</code> banks.</p>
+<ul>
+<li>Up to 16 WAV files become one bank.</li>
+<li>Listen to the original sound, then to what the CPC will play. Both waves are drawn.</li>
+<li>A gauge shows the space used in the CPC’s memory.</li>
+<li>One button adds the bank to your disk.</li>
+</ul>
+</div>
+</div>
+<div class="rangee inverse">
+<figure class="crt-fig"><div class="crt net"><img src="screenshot-map-en.png" width="717" height="256" alt="The map of the 360 sectors of a disk, in three colors" loading="lazy" decoding="async"></div></figure>
+<div>
+<h3>And also</h3>
+<p>The sector map shows the free space, the used space and the sectors of the selected file. Click one to see its content.</p>
+<ul>
+<li>Interface in English, French and Spanish.</li>
+<li>On Windows, drop your files onto the window.</li>
+<li><a href="#dev">A command-line version</a>, for scripts.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="start" aria-labelledby="start-h">
+<div class="wrap">
+<h2 id="start-h">Get started</h2>
+<div class="split">
+<div>
+<h3>Change the files of a disk</h3>
+<ol class="steps">
+<li>Click <strong>Open…</strong> and pick a <code>.dsk</code> image, or <strong>New</strong> for a blank disk.</li>
+<li>Pick a file in the list: its content appears on the right.</li>
+<li>Click <strong>Add</strong>, <strong>Extract</strong> or <strong>Delete</strong>.</li>
+</ol>
+<div class="callout"><p><strong>The disk is saved after every change.</strong> Work on a copy if you want to keep the original.</p></div>
+</div>
+<div>
+<h3 id="gotek">Prepare the stick of a Gotek</h3>
+<ol class="steps">
+<li>In the <strong>Gotek USB</strong> tab (<kbd class="fn">F2</kbd>), click <strong>Add</strong> and pick your disks.</li>
+<li>Click <strong>Choose…</strong> and pick the USB stick, then <strong>Generate USB</strong>.</li>
+<li><strong>Does your Gotek have the HxC firmware?</strong> Use <strong>Prepare HxC key…</strong> instead, with the HxC2001 files. They are not included: get <a href="https://hxc2001.com/docs/gotek_hxc_firmware/pages/download.html">the official archive</a>, and put <code>AUTOBOOT.HFE</code> and <code>HXCSDFE.CFG</code> in a folder named <code>HXC</code>, next to the program.</li>
+</ol>
+<div class="callout"><p><strong>With the HxC firmware, give every modified disk a new name.</strong> Otherwise loading may fail: <a href="https://cpc-wave.slr-ai.com/guide.html#gotek">here is why</a>.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="download" aria-labelledby="download-h">
+<div class="wrap">
+<h2 id="download-h">Download</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">File</th><th scope="col">For</th></tr></thead>
+<tbody>
+<tr><td data-label="File" class="wrapok"><strong><a href="https://github.com/ChristopheCruz/CPC-DISK/releases/download/v1.3.0/cpc-dsk-gui-1.3.0-windows-x64.exe">cpc-dsk-gui-1.3.0-windows-x64.exe</a></strong></td><td data-label="For" class="wrapok">Windows 10 or 11. A single 12 MB file, with nothing to install.</td></tr>
+<tr><td data-label="File" class="wrapok"><strong><a href="https://github.com/ChristopheCruz/CPC-DISK/releases/download/v1.3.0/cpc-dsk-gui-1.3.0-linux-x64">cpc-dsk-gui-1.3.0-linux-x64</a></strong></td><td data-label="For" class="wrapok">64-bit Linux. Make the file executable (<code>chmod +x</code>), then run it. For the pixel letters, also install <a href="https://github.com/ChristopheCruz/CPC-DISK/tree/HEAD/cpc_dsk/fonts">these two fonts</a>.</td></tr>
+<tr><td data-label="File" class="wrapok"><a href="#dev">The source code</a></td><td data-label="For" class="wrapok">Any computer with Python 3.9 or newer. No other dependency.</td></tr>
+</tbody></table></div>
+<div class="callout"><p><strong>Windows may show a warning the first time</strong>, because the program is not signed. Click “More info”, then “Run anyway”.</p></div>
+<p><a href="https://github.com/ChristopheCruz/CPC-DISK/releases">All the versions</a>, with what’s new and some example disks, are on GitHub.</p>
+</div>
+</section>
+
+<section id="keys" aria-labelledby="keys-h">
+<div class="wrap">
+<h2 id="keys-h">Shortcuts and command line</h2>
+<div class="split">
+<div>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Key</th><th scope="col">Action</th></tr></thead>
+<tbody>
+<tr><td data-label="Key" class="wrapok"><kbd class="fn">F1</kbd> <kbd class="fn">F2</kbd></td><td data-label="Action" class="wrapok">Disk tab, Gotek tab</td></tr>
+<tr><td data-label="Key" class="wrapok"><kbd class="fn">F3</kbd></td><td data-label="Action" class="wrapok">color or green monitor</td></tr>
+<tr><td data-label="Key" class="wrapok"><kbd class="fn">F4</kbd></td><td data-label="Action" class="wrapok">file list or sector map</td></tr>
+<tr><td data-label="Key" class="wrapok"><kbd>Ctrl</kbd> <kbd>O</kbd></td><td data-label="Action" class="wrapok">open a disk</td></tr>
+<tr><td data-label="Key" class="wrapok"><kbd>Ctrl</kbd> <kbd>N</kbd></td><td data-label="Action" class="wrapok">new disk</td></tr>
+<tr><td data-label="Key" class="wrapok"><kbd>Ctrl</kbd> <kbd>S</kbd></td><td data-label="Action" class="wrapok">save</td></tr>
+<tr><td data-label="Key" class="wrapok"><kbd>Del</kbd></td><td data-label="Action" class="wrapok">delete the selected file</td></tr>
+<tr><td data-label="Key" class="wrapok"><kbd>Ctrl</kbd> <kbd>wheel</kbd></td><td data-label="Action" class="wrapok">make the interface larger or smaller</td></tr>
+</tbody></table></div>
+</div>
+<div id="dev">
+<h3>With Python</h3>
+<pre>git clone https://github.com/ChristopheCruz/CPC-DISK.git
+cd CPC-DISK
+python -m cpc_dsk.gui</pre>
+<h3>On the command line</h3>
+<pre>python -m cpc_dsk.cli list game.dsk
+python -m cpc_dsk.cli read game.dsk PROG.BIN --out prog.bin
+python -m cpc_dsk.cli write game.dsk PROG.BIN prog.bin</pre>
+<p>The details are in <a href="https://github.com/ChristopheCruz/CPC-DISK/blob/HEAD/README.md">the README</a>.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects" aria-labelledby="projects-h">
+<div class="wrap">
+<h2 id="projects-h">More projects for the CPC</h2>
+<ul class="grid projets">
+<li class="card"><img src="assets/img/voisins/seq16-en.png" width="672" height="432" alt="The SEQ-16 screen: a sixteen-step pattern, on four voices" loading="lazy" decoding="async">
+<h3><a href="https://seq16.slr-ai.com/">SEQ-16</a></h3>
+<p>A 4-voice chiptune sequencer, to compose on the CPC. Its disks and sound banks open in CPC DISK.</p>
+<p class="liens"><span class="aller" aria-hidden="true">Visit the site</span> <a href="https://github.com/ChristopheCruz/CPC-SEQ-16">The code</a></p></li>
+<li class="card"><img src="assets/img/voisins/cpc-wave-en.png" width="672" height="432" alt="The CPC-Wave screen: the list of sounds, the waves and a piano" loading="lazy" decoding="async">
+<h3><a href="https://cpc-wave.slr-ai.com/">CPC-Wave</a></h3>
+<p>A wavetable synth computed live by the CPC: 112 sounds, an on-screen editor and three-note chords.</p>
+<p class="liens"><span class="aller" aria-hidden="true">Visit the site</span> <a href="https://github.com/ChristopheCruz/CPC-Wave">The code</a></p></li>
+<li class="card"><img src="assets/img/voisins/cpc-midi.png" width="672" height="432" alt="The CPC-MIDI picture: a sun shaped like a MIDI socket, above a piano keyboard" loading="lazy" decoding="async">
+<h3><a href="https://cpc-midi.slr-ai.com/">CPC-MIDI</a></h3>
+<p>A small build to play the CPC’s sound chip from a MIDI keyboard, with diagrams, a tutorial and 24 chiptune sounds.</p>
+<p class="liens"><span class="aller" aria-hidden="true">Visit the site</span> <a href="https://github.com/ChristopheCruz/CPC-MIDI">The code</a></p></li>
+</ul>
+</div>
+</section>
+
+<section id="credits" aria-labelledby="credits-h">
+<div class="wrap">
+<h2 id="credits-h">Thanks</h2>
+<div class="thanks">
+<div><h3>The program</h3>
+<ul>
+<li><a href="https://www.python.org/">Python</a> · <a href="https://pyinstaller.org/">PyInstaller</a></li>
+<li><a href="https://github.com/true-grue/ayumi">Ayumi</a>, for the sound of the CPC’s chip</li>
+<li><a href="https://github.com/dosfstools/dosfstools">dosfstools</a>, to check the USB stick images</li>
+<li><a href="assets/fonts/OFL-PressStart2P.txt">Press Start 2P</a> and <a href="assets/fonts/OFL-VT323.txt">VT323</a> fonts, OFL license</li>
+</ul>
+</div>
+<div><h3>Documentation and tests</h3>
+<ul>
+<li><a href="https://www.cpcwiki.eu/">CPCWiki</a>, for the disk formats</li>
+<li><a href="https://hxc2001.com/">HxC2001</a> · <a href="https://github.com/keirf/FlashFloppy">FlashFloppy</a>, the Gotek firmwares</li>
+<li><a href="http://www.winape.net/">WinAPE</a>, the emulator used for the tests</li>
+<li><a href="https://archive.org/">Internet Archive</a>, for real CPC disks</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>Made with <span class="heart" role="img" aria-label="love">♥</span> for the CPC · <a href="https://github.com/ChristopheCruz/CPC-DISK">CPC DISK on GitHub</a></p>
+<p><strong>More CPC projects:</strong> <a href="https://seq16.slr-ai.com/">SEQ-16</a>, the chiptune sequencer · <a href="https://cpc-wave.slr-ai.com/">CPC-Wave</a>, the wavetable synth · <a href="https://cpc-midi.slr-ai.com/">CPC-MIDI</a>, the MIDI interface</p>
+<p>CPC DISK is released under the <a href="https://github.com/ChristopheCruz/CPC-DISK/blob/HEAD/LICENSE">MIT license</a>. The HxC firmware belongs to HxC2001 and is not included. Amstrad and CPC are trademarks of their respective owners, who are not connected with this project.</p>
+</div>
+</footer>
+</body>
+</html>

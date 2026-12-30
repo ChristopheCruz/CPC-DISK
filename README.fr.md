@@ -24,7 +24,7 @@ Une interface au look « écran CPC », en pur Python, sans aucune dépendance e
 ![Licence](https://img.shields.io/badge/licence-MIT-000080?style=flat-square&labelColor=FF8000)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-soutenir-000080?style=flat-square&labelColor=FFDD00&logo=buymeacoffee&logoColor=000000)](https://www.buymeacoffee.com/ChristopheCruz)
 
-[🇫🇷 Français](README.fr.md) · [🇬🇧 English](README.md)
+[🇫🇷 Français](README.fr.md) · [🇬🇧 English](README.md) · [🌐 Site web : cpc-disk.slr-ai.com](https://cpc-disk.slr-ai.com/fr/)
 
 </div>
 
@@ -235,6 +235,8 @@ cpc_dsk/
     └── hxc.py        Clé HxC (fichiers du firmware HxC + disquettes)
 ```
 
+Le site web est dans `docs/`. `scripts/gen_site.py` fabrique ses pages, et `scripts/captures.py` les captures d'écran.
+
 ## Soutenir le projet
 
 CPC Disk Editor est gratuit et le restera. S'il t'a évité quelques heures de manipulations de disquettes, ou s'il a redonné vie à un vieux 6128 grâce au Gotek, tu peux m'offrir un café : ça finance du temps pour les prochaines fonctionnalités.
@@ -284,6 +286,8 @@ CPC DISK repose sur le travail d'autres personnes. Merci à elles.
 ## Voir aussi
 
 - **[SEQ-16](https://github.com/ChristopheCruz/CPC-SEQ-16)** : un tracker chiptune pour l'Amstrad CPC 6128 (séquenceur, instruments, samples et digidrums). Il utilise la bibliothèque disque de ce projet (`cpc_dsk`) pour fabriquer ses disquettes, et son éditeur de samples est l'onglet Samples SEQ-16. Site, mode d'emploi et vidéo : [seq16.slr-ai.com](https://seq16.slr-ai.com/fr/).
+- **[CPC-Wave](https://cpc-wave.slr-ai.com/fr/)** : un synthé à tables d'ondes pour CPC 6128, avec 112 sons et un éditeur à l'écran.
+- **[CPC-MIDI](https://cpc-midi.slr-ai.com/fr/)** : un petit montage pour jouer de la puce sonore du CPC au clavier MIDI.
 
 ## Licence
 
